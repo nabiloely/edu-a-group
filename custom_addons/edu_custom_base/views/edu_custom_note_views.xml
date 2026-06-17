@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="edu_custom_note_view_list" model="ir.ui.view">
+        <field name="name">edu.custom.note.list</field>
+        <field name="model">edu.custom.note</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="create_date"/>
+                <field name="active"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="edu_custom_note_view_form" model="ir.ui.view">
+        <field name="name">edu.custom.note.form</field>
+        <field name="model">edu.custom.note</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <field name="name"/>
+                        <field name="active"/>
+                    </group>
+                    <group>
+                        <field name="description"/>
+                    </group>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="edu_custom_note_action" model="ir.actions.act_window">
+        <field name="name">Educational Notes</field>
+        <field name="res_model">edu.custom.note</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <menuitem id="edu_custom_root_menu" name="Education Custom" sequence="70"/>
+    <menuitem id="edu_custom_note_menu" name="Notes" parent="edu_custom_root_menu" action="edu_custom_note_action" sequence="10"/>
+</odoo>
+

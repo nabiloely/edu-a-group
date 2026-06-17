@@ -1,0 +1,18 @@
+# Python/Odoo runtime artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.log
+
+# Local IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local-only dumps and filestores
+*.dump
+*.sql
+*.zip
+filestore/
+
